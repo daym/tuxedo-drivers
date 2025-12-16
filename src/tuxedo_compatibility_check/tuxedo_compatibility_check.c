@@ -191,6 +191,7 @@ static const struct x86_cpu_id skip_tuxedo_dmi_string_check_match[] = {
 	X86_MATCH_VENDOR_FAM_MODEL(AMD, 25, 0x40, NULL),
 	X86_MATCH_VENDOR_FAM_MODEL(AMD, 25, 0x44, NULL),
 	X86_MATCH_VENDOR_FAM_MODEL(AMD, 25, 0x50, NULL),
+	X86_MATCH_VENDOR_FAM(AMD, 26, NULL),  // AMD Strix Point
 	{ }
 };
 
